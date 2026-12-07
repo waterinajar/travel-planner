@@ -1,0 +1,32 @@
+﻿category,subcategory,name,travel_style,min_cost,max_cost
+Accommodation,Hotel,Silver Cloud Hotel,Luxury,318,318
+Accommodation,Hotel,Ändra Hotel Seattle,Luxury,372,372
+Accommodation,Hotel,The State Hotel,Luxury,453,453
+Accommodation,Hotel,The Sound Hotel,Luxury,412,412
+Accommodation,Hotel,Populus Seattle,Luxury,522,522
+Accommodation,Hotel,Hotel Sorrento,Luxury,255,255
+Accommodation,Hotel,Sheraton Grand Seattle,Luxury,280,280
+Accommodation,Hotel,Silver Cloud Hotel,Luxury,282,282
+Accommodation,Hotel,Inn at the Market,Luxury,590,590
+Accommodation,Motel,Mayflower Park Hotel,Mid-range,264,264
+Accommodation,Motel,Columbus Motor Inn,Mid-range,103,103
+Accommodation,Motel,Marco Polo Motel,Mid-range,137,137
+Accommodation,Motel,Days Inn,Mid-range,100,100
+Accommodation,Motel,La Hacienda Motel,Mid-range,125,125
+Accommodation,Motel,Travelodge,Mid-range,122,122
+Accommodation,Motel,The Grove West Seattle Inn,Mid-range,171,171
+Accommodation,Motel,Jet Inn Motel,Mid-range,89,89
+Accommodation,Hostel,American Hotel Hostel,Budget,69,69
+Accommodation,Hostel,Green tortoise Hostel,Budget,71,71
+Food,Budget Breakfast,,Budget,8,15
+Food,Budget Lunch,,Budget,12,20
+Food,Budget Dinner,,Budget,18,25
+Food,Mid-range Breakfast,,Mid-range,15,30
+Food,Mid-range Lunch,,Mid-range,20,40
+Food,Mid-range Dinner,,Mid-range,25,60
+Food,Luxury Breakfast,,Luxury,30,50
+Food,Luxury Lunch,,Luxury,40,100
+Food,Luxury Dinner,,Luxury,60,150
+Transport,,Public Transportation Day Pass,,6,6
+Transport,,Car Rental,,35,100
+Transport,,Uber,,60,180
